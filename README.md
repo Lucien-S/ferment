@@ -1,6 +1,6 @@
 # Ferment
 
-Contrôleur de chambre de fermentation tempérée, à base d'Arduino Nano V3 (ATmega328P).
+Contrôleur de chambre de fermentation tempérée, à base d'Elegoo Nano V3 (ATmega328P).
 
 Le boîtier (caisse en Sagex isolée) est chauffé par un câble chauffant (17W/m) piloté par un relais, avec un ventilateur pour brasser l'air chaud. Un capteur DS18B20 mesure la température ambiante et un thermostat à hystérésis régule le chauffage pour maintenir une consigne réglable pendant une durée de fermentation donnée (en jours).
 
